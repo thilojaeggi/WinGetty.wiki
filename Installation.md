@@ -1,7 +1,3 @@
-## Overview
-
-WinGetty is an open source REST backend for creating a private WinGet repository without having to use Azure. It allows you to host your own WinGet repository and manage packages, enabling you to create a centralized repository for your organization or personal use.
-
 ## Installation
 
 The installation process for WinGetty is straightforward. Follow the steps below to get started:
