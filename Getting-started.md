@@ -20,7 +20,7 @@ This command launches the WinGetty container in the background.
 If you're running WinGetty on a remote server, replace localhost with the appropriate IP address or hostname.
 7. Upon accessing the web interface for the first time, you will be prompted to register a user.
 
-**Note: WinGet requires HTTPS for secure communication and without it nothing will work. It is recommended to put WinGetty behind a reverse proxy with a valid SSL/TLS certificate.**
+**Note: WinGet requires HTTPS for secure communication and without it Winget will throw an error. It is recommended to put WinGetty behind a reverse proxy with a valid SSL/TLS certificate.**
 
 By using a reverse proxy with HTTPS, you can ensure secure transmission of data between clients and WinGetty. Popular reverse proxy solutions include NGINX, Apache, and Caddy. Please refer to the documentation of your chosen reverse proxy for detailed instructions on configuring SSL/TLS certificates.
 
