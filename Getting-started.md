@@ -34,7 +34,7 @@ Once you have WinGetty up and running, you can easily add the repository to WinG
 2. Log in to the web interface using your registered user credentials.
 3. In the navigation menu, click on the "Setup" tab. This tab provides you with the necessary command to add the WinGetty repository to WinGet.
 4. On the "Setup" page, you will see the exact command you need to enter in your command prompt or PowerShell window to register the WinGetty repository. The command will look similar to the following:
-`winget source add -n WinGetty -t "Microsoft.Rest" -a https://wingetty.dev/`
+`winget source add -n WinGetty -t "Microsoft.Rest" -a https://wingetty.dev/api/`  
 This command adds the WinGetty repository as a source in WinGet.
 5. Copy the command from the web interface.
 6. Open your command prompt or PowerShell and paste the copied command.
