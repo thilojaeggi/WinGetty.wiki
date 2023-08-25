@@ -19,4 +19,4 @@ If you're running WinGetty on a remote server, replace localhost with the approp
 > ⚠️ **Note**: WinGet requires HTTPS for secure communication and without it WinGet will throw an error. It is recommended to put WinGetty behind a reverse proxy with a valid SSL/TLS certificate.  
 By using a reverse proxy with HTTPS, you can ensure secure transmission of data between clients and WinGetty. Popular reverse proxy solutions include NGINX, Apache, and Caddy. Please refer to the documentation of your chosen reverse proxy for detailed instructions on configuring SSL/TLS certificates.
 
-### **Congratulations! You have successfully installed and configured WinGetty. You can now begin managing your private WinGet repository using the web interface.**
+**Congratulations! You have successfully installed and configured WinGetty. You can now begin managing your private WinGet repository using the web interface.**
