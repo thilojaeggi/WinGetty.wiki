@@ -1,5 +1,3 @@
-## Adding the WinGetty Repository to WinGet
-
 Once you have WinGetty up and running, you can easily add the repository to WinGet by following these steps:
 
 1. Access the WinGetty web interface by opening your browser and navigating to http://localhost:8080. If you're running WinGetty on a remote server, replace localhost with the appropriate IP address or hostname.
