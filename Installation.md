@@ -1,5 +1,3 @@
-## Installation
-
 The installation process for WinGetty is straightforward. Follow the steps below to get started:
 
 1. Install Docker on your machine. Refer to the [official Docker documentation](https://docs.docker.com/get-docker/) for instructions specific to your operating system.
